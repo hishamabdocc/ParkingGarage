@@ -68,7 +68,7 @@ namespace ParkingGarageSystem
                             Console.WriteLine("Shutting down system. Goodbye!");
                             continue;
                         default:
-                            Console.WriteLine("[!] Invalid choice. Please enter a number between 1 and 5.");
+                            Console.WriteLine("[!] Invalid choice. Please enter a number between 1 and 7.");
                             break;
                     }
                 }
